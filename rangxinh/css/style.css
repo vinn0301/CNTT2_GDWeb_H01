@@ -310,3 +310,85 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+/* Ảnh co giãn */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Khối thẻ: 1 thẻ mỗi hàng */
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex-basis: 100%;
+  min-width: 0;
+}
+
+/* Hero: chữ và ảnh xếp dọc */
+.hero {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+/* Chân trang: các cột xếp dọc */
+.footer-inner {
+  flex-direction: column;
+}
+
+.footer-col {
+  flex-basis: auto;
+}
+
+/* Tránh cuộn ngang trên màn hình hẹp (320px) */
+body {
+  overflow-wrap: break-word;
+}
+
+.header-inner,
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  max-width: 100%;
+}
+
+/* --- Từ 768px --- */
+@media (min-width: 768px) {
+  .card {
+    flex-basis: 31%;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-text {
+    min-width: 0;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+}
+
+/* --- Từ 1024px --- */
+@media (min-width: 1024px) {
+  .footer-inner {
+    flex-direction: row;
+  }
+
+  .footer-col {
+    flex-basis: 220px;
+  }
+}
